@@ -24,11 +24,6 @@ A retail business wants to know which products, categories and regions drive rev
 - Profit Margin: 12.47%
 - Total Orders: 5,009
 
-## Dashboard
-![Dashboard](Dashboard.png)
-
-Visuals: KPI cards, monthly revenue trend, top 10 products, category performance, region performance, sub-category profit, and Year and Region slicers.
-
 ## Key Insights
 1. **Steady growth:** Revenue grew about 51%, from 484K in 2014 to 733K in 2017.
 2. **Profit grew faster than revenue:** Profit rose from 49.5K to 93.4K (about 89%), and margin improved from 10.2% to 12.7%.
